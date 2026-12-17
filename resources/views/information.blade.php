@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Information | KMID - Komunitas Mahasiswa Inovasi Digital</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+</head>
+
+<body class="antialiased text-[#1F1F1F] bg-white selection:bg-[#004ADA] selection:text-white">
+
+    <!-- SITE HEADER / NAVBAR -->
+    @include('layouts.navbar')
+
+    <main>
+        {{-- ============================================= --}}
+        {{-- SECTION 1: HERO SECTION --}}
+        {{-- ============================================= --}}
+        <section id="home" class="relative isolate z-[1] flex items-center min-h-[50.3vw] pt-36 pb-24 sm:pt-44 sm:pb-32 overflow-x-clip">
+
+            <!-- Layer pola organik: kuat di kiri, memudar ke kanan & bawah -->
+            <div aria-hidden="true"
+                 class="absolute inset-0 -z-20 bg-[url('/images/desainKMID/Hi-fi-design/ornamentBackground.png')] bg-cover bg-top-left bg-no-repeat
+                        [-webkit-mask-image:radial-gradient(ellipse_58%_95%_at_0%_42%,#000_15%,transparent_100%)]
+                        [mask-image:radial-gradient(ellipse_58%_95%_at_0%_42%,#000_15%,transparent_100%)]"></div>
+
+            <!-- Layer glow biru tepat di bawah navbar -->
+            <div aria-hidden="true"
+                 class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_31vw_10.5vw_at_48%_6.4vw,rgba(0,74,218,0.42)_0%,rgba(0,74,218,0.2)_45%,rgba(0,74,218,0)_100%)]"></div>
+
+            <!-- Ornamen: asterisk (kiri) & bintang empat sudut (tengah-kanan) -->
+            <img src="{{ asset('images/desainKMID/Hi-fi-design/Rectangle 2762.svg') }}" alt="" aria-hidden="true"
+                 class="absolute z-[1] h-auto max-w-none pointer-events-none select-none left-[9.7vw] top-[13.3vw] w-[32vw] md:w-[21.2vw]">
+            <img src="{{ asset('images/desainKMID/Hi-fi-design/Star 3.svg') }}" alt="" aria-hidden="true"
+                 class="absolute z-[1] h-auto max-w-none pointer-events-none select-none left-[63.3vw] top-[24.3vw] w-[22vw] md:w-[14vw]">
+
+            <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal-on-scroll">
+                <!-- Headline -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#1F1F1F] leading-[1.12]">
+                    Pusat
+                    <span class="text-[#004ADA]">Informasi inovasi <br> </span> digital <span class="text-[#004ADA]">KMID</span> <span class="text-[#FEA515]">UGM</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="mt-6 text-base sm:text-lg md:text-xl text-[#474747] max-w-3xl mx-auto leading-relaxed font-normal">
+                    Wadah kolaborasi mahasiswa UGM untuk belajar, berinovasi, dan mengembangkan ide inovasi digital yang aplikatif.
+                </p>
+
+
+            </div>
+        </section>
+
+        {{-- ============================================= --}}
+        {{-- SECTION 1B: BERITA TERBARU (CAROUSEL)        --}}
+        {{-- ============================================= --}}
+        @include('partials.berita-carousel')
+
+        {{-- ============================================= --}}
+        {{-- SECTION 2: PENGUMUMAN RESMI & CARD SECTION --}}
+        {{-- ============================================= --}}
+        <section id="lidm" class="bg-[#2F5DF5] py-20 lg:py-28 relative overflow-hidden">
+            <!-- Subtle Background Glows -->
+            <div class="absolute -top-32 -left-32 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none">
+            </div>
+            <div
+                class="absolute -bottom-32 -right-32 w-96 h-96 bg-[#FEA515]/20 rounded-full blur-3xl pointer-events-none">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                    <!-- Left Column: Recruitment Card -->
+                    <div class="lg:col-span-5 reveal-on-scroll">
+                        <div
+                            class="rounded-2xl border border-white/70 bg-white p-7 shadow-2xl shadow-blue-950/15 sm:p-8">
+                            <div
+                                class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-5">
+                                <span class="text-xs font-bold uppercase tracking-wide text-[#2F5DF5]">
+                                    REKRUTMEN PENDAFTARAN
+                                </span>
+                                <span class="rounded-full bg-[#FFF3C4] px-3 py-1 text-xs font-medium text-[#8A3F13]">
+                                    Deadline: 28 Feb 2025
+                                </span>
+                            </div>
+
+                            <div class="pt-5">
+                                <h3 class="text-2xl font-extrabold leading-tight text-[#171C2F]">
+                                    Open Recruitment Pengurus KMID Periode 2025/2026
+                                </h3>
+                                <p class="mt-2 text-base leading-relaxed text-[#596579]">
+                                    Bergabunglah bersama keluarga inovasi digital UGM untuk mengelola kompetisi,
+                                    workshop teknologi, dan jejaring industri.
+                                </p>
+                            </div>
+
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                <span
+                                    class="rounded-lg bg-[#F1F4F8] px-3 py-1.5 text-sm font-medium text-[#39465B]">Media
+                                    Creative</span>
+                                <span
+                                    class="rounded-lg bg-[#F1F4F8] px-3 py-1.5 text-sm font-medium text-[#39465B]">Humas
+                                    &amp; Publikasi</span>
+                                <span
+                                    class="rounded-lg bg-[#F1F4F8] px-3 py-1.5 text-sm font-medium text-[#39465B]">IPDP</span>
+                                <span
+                                    class="rounded-lg bg-[#F1F4F8] px-3 py-1.5 text-sm font-medium text-[#39465B]">ITDP</span>
+                            </div>
+
+                            <div
+                                class="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
+                                <span class="text-sm text-[#91A0B8]">UGM Active Students</span>
+                                <a href="{{ route('open-recruitment') }}"
+                                    class="inline-flex items-center gap-1 rounded-lg bg-[#2F5DF5] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#244BD0]">
+                                    Daftar Sekarang
+                                    <span aria-hidden="true">&nearr;</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Pusat Inkubasi LIDM Content -->
+                    <div class="lg:col-span-7 text-white reveal-on-scroll">
+                        <h2
+                            class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight">
+                            Pengumuman resmi
+                        </h2>
+
+                        <p class="text-white/85 text-sm sm:text-base leading-relaxed mt-4 max-w-xl">
+                            Pusat rilis informasi resmi KMID dan Subdirektorat Kreativitas Mahasiswa UGM.
+                            Segala alur pendaftaran kontingen lomba, fasilitasi pendanaan karya, dan surat
+                            tugas delegasi kampus dikomunikasikan secara terpadu di sini.
+                        </p>
+
+                        <!-- Three announcement benefits -->
+                        <div class="mt-7 grid grid-cols-1 gap-5 border-t border-white/20 pt-6 sm:grid-cols-3">
+                            <div class="flex items-start gap-3">
+                                <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
+                                    <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.5"
+                                        viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </span>
+                                <span class="text-base font-semibold leading-snug text-white">
+                                    Transparansi Seleksi Kontingen
+                                </span>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
+                                    <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.5"
+                                        viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </span>
+                                <span class="text-base font-semibold leading-snug text-white">
+                                    Bimbingan Mentor Eksklusif
+                                </span>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
+                                    <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.5"
+                                        viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </span>
+                                <span class="text-base font-semibold leading-snug text-white">
+                                    Akses Fasilitas Lab &amp; Cloud
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {{-- ============================================= --}}
+        {{-- SECTION 3: INFO KOMPETISI NASIONAL GRID --}}
+        {{-- ============================================= --}}
+        <section id="prestasi" class="py-20 lg:py-28 relative overflow-hidden bg-white">
+            <!-- Golden Starburst Decorative Flares -->
+            <div class="absolute -bottom-8 left-0 aspect-[215/504] w-[150px] sm:w-[215px] pointer-events-none z-0" aria-hidden="true">
+                <img src="{{ asset('images/desainKMID/Hi-fi-design/Star 2.svg') }}" alt=""
+                    class="w-full h-full opacity-90">
+            </div>
+            <div class="absolute -top-10 right-0 aspect-[150/227] w-[110px] sm:w-[155px] pointer-events-none z-0" aria-hidden="true">
+                <img src="{{ asset('images/desainKMID/Hi-fi-design/Star 3 (1).svg') }}" alt=""
+                    class="w-full h-full opacity-85">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- Section Heading -->
+                <div class="text-center mb-16 sm:mb-20 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1F1F1F] tracking-tight">
+                        Info kompetisi nasional
+                    </h2>
+                    <!-- Orange Pill Underline -->
+                    <div class="w-14 h-1.5 bg-[#FEA515] rounded-full mx-auto mt-2.5"></div>
+                </div>
+
+                <!-- Kartu Info Kompetisi (dari Info Kompetisi & berita kategori Info Kompetisi) -->
+                @if ((isset($infoKompetisis) && $infoKompetisis->isNotEmpty()) || $kompetisi->isNotEmpty())
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                        @foreach (($infoKompetisis ?? collect()) as $infoItem)
+                            <div
+                                class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-100 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal-on-scroll">
+                                <div>
+                                    <div class="flex items-center justify-between gap-4">
+                                        <span
+                                            class="inline-block bg-[#FFF9EE] text-[#FEA515] border border-[#FEA515]/30 text-[11px] font-bold px-3 py-1.5 rounded-lg tracking-wide uppercase">
+                                            {{ $infoItem->organizer }} · {{ $infoItem->year }}
+                                        </span>
+                                        <div
+                                            class="w-9 h-9 bg-[#F4F7FF] rounded-xl flex items-center justify-center p-2 flex-shrink-0">
+                                            <img src="{{ asset('images/desainKMID/Hi-fi-design/Frame 1686560879.svg') }}"
+                                                alt="KMID" class="w-full h-auto">
+                                        </div>
+                                    </div>
+
+                                    <h3 class="text-xl sm:text-2xl font-bold text-[#1F1F1F] mt-5 leading-snug">
+                                        {{ $infoItem->title }}
+                                    </h3>
+
+                                    <p class="text-sm text-[#707070] leading-relaxed mt-3 line-clamp-3">
+                                        {{ $infoItem->description }}
+                                    </p>
+                                    <p class="text-xs font-semibold text-[#1F1F1F] mt-3">
+                                        Tenggat: {{ $infoItem->deadline }}
+                                    </p>
+                                </div>
+
+                                @if(!empty($infoItem->link))
+                                    <div>
+                                        <a href="{{ $infoItem->link }}" target="_blank" rel="noopener noreferrer"
+                                            class="inline-flex items-center gap-1 mt-5 rounded-lg bg-[#2F5DF5] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#244BD0]">
+                                            {{ $infoItem->link_label ?: 'Lihat info resmi' }}
+                                            <span aria-hidden="true">&nearr;</span>
+                                        </a>
+                                    </div>
+                                @endif
+                            </div>
+                        @endforeach
+
+                        @foreach ($kompetisi as $item)
+                            <div
+                                class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-100 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal-on-scroll">
+                                <div>
+                                    <div class="flex items-center justify-between gap-4">
+                                        <span
+                                            class="inline-block bg-[#FFF9EE] text-[#FEA515] border border-[#FEA515]/30 text-[11px] font-bold px-3 py-1.5 rounded-lg tracking-wide uppercase">
+                                            {{ $item->badge }}
+                                        </span>
+                                        <div
+                                            class="w-9 h-9 bg-[#F4F7FF] rounded-xl flex items-center justify-center p-2 flex-shrink-0">
+                                            <img src="{{ asset('images/desainKMID/Hi-fi-design/Frame 1686560879.svg') }}"
+                                                alt="KMID" class="w-full h-auto">
+                                        </div>
+                                    </div>
+
+                                    <h3 class="text-xl sm:text-2xl font-bold text-[#1F1F1F] mt-5 leading-snug">
+                                        {{ $item->judul }}
+                                    </h3>
+
+                                    <p class="text-sm text-[#707070] leading-relaxed mt-3 line-clamp-3">
+                                        {{ $item->ringkasan }}
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <a href="{{ route('berita.show', $item) }}"
+                                        class="inline-flex items-center gap-1 mt-5 rounded-lg bg-[#2F5DF5] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#244BD0]">
+                                        Lihat selengkapnya
+                                        <span aria-hidden="true">&nearr;</span>
+                                    </a>
+                                </div>
+                            </div>
+                        @endforeach
+                    </div>
+
+                    @if($kompetisi->isNotEmpty())
+                        {{ $kompetisi->links('partials.kmid-pagination') }}
+                    @endif
+                @else
+                    <p class="text-center text-sm text-[#707070] reveal-on-scroll">Belum ada info kompetisi yang dipublikasikan.</p>
+                @endif
+            </div>
+        </section>
+
+        
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-[#00297A] text-white pt-16 pb-8 border-t border-blue-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 pb-12">
+                <!-- Left Info -->
+                <div class="lg:col-span-7">
+                    <a href="{{ route('home') }}" class="inline-block mb-5">
+                        <img src="{{ asset('images/desainKMID/Hi-fi-design/Frame 1686560881.svg') }}"
+                            alt="KMID Footer Logo" class="h-12 w-auto brightness-0 invert">
+                    </a>
+                    <address class="not-italic text-blue-100/80 text-sm sm:text-base leading-relaxed max-w-md">
+                        Bulaksumur, Caturtunggal, Kapanewon Depok,<br>
+                        Kabupaten Sleman, Daerah Istimewa<br>
+                        Yogyakarta 55281.
+                    </address>
+
+                    <!-- Social Media Links -->
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 bg-[#0C5EFF] hover:bg-[#3C7EFF] rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 shadow-md"
+                            aria-label="Instagram KMID">
+                            <svg class="w-5 h-5 fill-current text-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 bg-[#0C5EFF] hover:bg-[#3C7EFF] rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 shadow-md"
+                            aria-label="YouTube KMID">
+                            <svg class="w-5 h-5 fill-current text-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 bg-[#0C5EFF] hover:bg-[#3C7EFF] rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 shadow-md"
+                            aria-label="X KMID">
+                            <svg class="w-4 h-4 fill-current text-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer"
+                            class="w-10 h-10 bg-[#0C5EFF] hover:bg-[#3C7EFF] rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-105 active:scale-95 shadow-md"
+                            aria-label="TikTok KMID">
+                            <svg class="w-4 h-4 fill-current text-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.56-1.36 1.52-1.4 2.52-.06 1.25.54 2.49 1.54 3.19 1 .7 2.37.82 3.46.3 1.02-.48 1.71-1.5 1.77-2.62.06-2.96.02-5.92.03-8.88 0-3.08-.01-6.16.01-9.24z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Nav Columns -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-base text-white mb-4 tracking-wider">Page</h4>
+                        <ul class="space-y-2.5 text-sm">
+                            <li><a href="{{ route('home') }}"
+                                    class="text-blue-100/80 hover:text-white transition-colors">Home</a></li>
+                            <li><a href="{{ route('about') }}"
+                                    class="text-blue-100/80 hover:text-white transition-colors">About</a></li>
+                            <li><a href="{{ route('activities') }}"
+                                    class="text-blue-100/80 hover:text-white transition-colors">Activities</a></li>
+                            <li><a href="{{ route('impact') }}"
+                                    class="text-blue-100/80 hover:text-white transition-colors">Impact</a></li>
+                            <li><a href="{{ route('information') }}"
+                                    class="text-blue-100/80 hover:text-white transition-colors">Information</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-base text-white mb-4 tracking-wider">Support</h4>
+                        <ul class="space-y-2.5 text-sm">
+                            <li><a href="{{ route('home') }}#faq"
+                                    class="text-blue-100/80 hover:text-white transition-colors">FAQ</a></li>
+                            <li><a href="mailto:kmid@ugm.ac.id"
+                                    class="text-blue-100/80 hover:text-white transition-colors">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Line & Copyright -->
+            <div class="border-t border-blue-900/60 pt-8 text-center text-xs sm:text-sm text-blue-200/70">
+                <p>&copy; KMID. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
